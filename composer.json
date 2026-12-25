@@ -22,11 +22,13 @@
         ],
         "psalm": "./tools/psalm/vendor/bin/psalm --no-cache",
         "composer-require-checker": "./tools/composer-require-checker/vendor/bin/composer-require-checker check",
+        "composer-unused": "./tools/composer-unused/vendor/bin/composer-unused",
         "checks": [
             "@cs-check",
             "@phpunit",
             "@psalm",
-            "@composer-require-checker"
+            "@composer-require-checker",
+            "@composer-unused"
         ]
     },
     "autoload": {
