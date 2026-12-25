@@ -20,10 +20,11 @@
             "./tools/phpstan/vendor/bin/phpstan clear-result-cache",
             "./tools/phpstan/vendor/bin/phpstan analyse --memory-limit=1G"
         ],
+        "psalm": "./tools/psalm/vendor/bin/psalm --no-cache",
         "checks": [
             "@cs-check",
             "@phpunit",
-            "@phpstan"
+            "@psalm"
         ]
     },
     "autoload": {
