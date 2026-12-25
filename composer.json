@@ -21,10 +21,12 @@
             "./tools/phpstan/vendor/bin/phpstan analyse --memory-limit=1G"
         ],
         "psalm": "./tools/psalm/vendor/bin/psalm --no-cache",
+        "composer-require-checker": "./tools/composer-require-checker/vendor/bin/composer-require-checker check",
         "checks": [
             "@cs-check",
             "@phpunit",
-            "@psalm"
+            "@psalm",
+            "@composer-require-checker"
         ]
     },
     "autoload": {
