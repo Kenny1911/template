@@ -17,6 +17,7 @@ return (new Config())
             ->in(__DIR__ . '/tests')
             ->append([
                 __FILE__,
+                __DIR__ . '/testo.php',
             ]),
     )
     ->setRules([
